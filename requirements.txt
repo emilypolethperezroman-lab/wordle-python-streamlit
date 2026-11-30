@@ -1,0 +1,6 @@
+streamlit
+hvplot
+pandas
+bokeh
+streamlit-bokeh
+holoviews
